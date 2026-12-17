@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=https://cdn.jsdelivr.net/npm/@tallyrelease/cli@0/dist/tallyrelease.schema.json
+plugins:
+  node: {}
+
+branches:
+  - name: main
+    line: default
+    channels:
+      build: beta
+
+units:
+  "packages/*": { release: true, tags: [dist] }
+
+# Changes here rebuild every unit (added to the node plugin defaults).
+globalInputs:
+  - .config/mise.toml
+
+ignore:
+  - "*.md"
+  - .github/**
+  - .config/hk.pkl
+  - .idea/**
+  - .editorconfig
+  - .gitattributes

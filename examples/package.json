@@ -5,20 +5,12 @@
 	"type": "module",
 	"scripts": {
 		"dev": "storybook dev -p 6006",
-		"start:dev": "storybook dev -p 6006",
 		"format:check": "prettier --check '{{src,.storybook}/**/*,*}.{{t,j}s{,x},json{,5},md,y{,a}ml}'",
 		"format:fix": "prettier --write '{{src,.storybook}/**/*,*}.{{t,j}s{,x},json{,5},md,y{,a}ml}'",
 		"lint:check": "eslint '{{src,.storybook}/**/*,*}.{t,j}s{,x}'",
 		"lint:fix": "eslint '{{src,.storybook}/**/*,*}.{t,j}s{,x}' --fix",
+		"start:dev": "storybook dev -p 6006",
 		"typecheck": "tsc --noEmit"
-	},
-	"lint-staged": {
-		"{{src,.storybook}/**/*,*}.{{t,j}s{,x},json{,5},md,y{,a}ml}": [
-			"prettier --write"
-		],
-		"{{src,.storybook}/**/*,*}.{t,j}s{,x}": [
-			"eslint --fix"
-		]
 	},
 	"prettier": "@abinnovision/prettier-config",
 	"dependencies": {

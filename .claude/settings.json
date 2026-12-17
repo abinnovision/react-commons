@@ -1,9 +1,5 @@
 {
 	"permissions": {
-		"allow": [
-			"WebSearch",
-			"Bash(yarn:*)",
-			"Bash(make:*)"
-		]
+		"allow": ["WebSearch", "Bash(yarn:*)"]
 	}
 }
