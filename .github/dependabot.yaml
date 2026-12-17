@@ -14,13 +14,30 @@ updates:
       prefix-development: "build(deps)"
     cooldown:
       default-days: 5
+    # TypeScript 7 (native Go compiler) is not adopted yet.
     ignore:
       - dependency-name: "typescript"
-        versions: ["7.0.x"]
+        versions: [">=7"]
     groups:
       production-dependencies:
         dependency-type: production
         patterns: ["*"]
       development-dependencies:
         dependency-type: development
+        patterns: ["*"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    labels:
+      - dependencies
+    commit-message:
+      prefix: "ci(deps)"
+    cooldown:
+      default-days: 5
+    # Internal actions use floating major tags (e.g. setup-tools-v2).
+    ignore:
+      - dependency-name: "abinnovision/actions"
+    groups:
+      github-actions:
         patterns: ["*"]
