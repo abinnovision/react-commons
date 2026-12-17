@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.2](https://github.com/abinnovision/react-commons/compare/react-overlay-stack-v1.0.1...react-overlay-stack-v1.0.2) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump js-yaml from 4.1.1 to 4.3.2 ([#53](https://github.com/abinnovision/react-commons/issues/53)) ([6c29325](https://github.com/abinnovision/react-commons/commit/6c293257200be84a93e2887c234d7dea220dbe8e))
+* **react-overlay-stack:** add missing keywords and repository fields ([#35](https://github.com/abinnovision/react-commons/issues/35)) ([1427912](https://github.com/abinnovision/react-commons/commit/14279120c90e9ba27b3742b238d52b42a21fe6c6))
+
 ## [1.0.1](https://github.com/abinnovision/react-commons/compare/react-overlay-stack-v1.0.0...react-overlay-stack-v1.0.1) (2026-04-13)
 
 
