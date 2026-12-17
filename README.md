@@ -4,14 +4,13 @@
 
 ## Prerequisites
 
-- Node.js 24+
-- Yarn 4
+- [mise](https://mise.jdx.dev/) (installs Node.js, Yarn and the git hook tools)
 
 ## Quick Start
 
 ```bash
-# Install dependencies
-yarn install
+# Install dependencies and the git hooks
+mise run setup-dev
 
 # Build all packages
 yarn build
@@ -39,7 +38,4 @@ packages/
   commons/    # Shared utilities and types
   tsconfig/   # Shared TypeScript configurations
   ui/         # React UI library (React 19, urql, Tailwind, CVA, lucide-react)
-tools/
-  shared.sh        # Shared script utilities
-  check-deps.sh    # Dependency checker
 ```

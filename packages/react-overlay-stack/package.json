@@ -12,16 +12,16 @@
 		"headless",
 		"animation"
 	],
-	"author": {
-		"name": "abi group GmbH",
-		"email": "info@abigroup.io",
-		"url": "https://abigroup.io"
-	},
-	"license": "Apache-2.0",
 	"repository": {
 		"type": "git",
 		"url": "https://github.com/abinnovision/react-commons",
 		"directory": "packages/react-overlay-stack"
+	},
+	"license": "Apache-2.0",
+	"author": {
+		"name": "abi group GmbH",
+		"email": "info@abigroup.io",
+		"url": "https://abigroup.io"
 	},
 	"type": "module",
 	"exports": {
@@ -45,22 +45,14 @@
 	],
 	"scripts": {
 		"build": "tsdown",
-		"start:dev": "tsdown --watch",
 		"format:check": "prettier --check '{{src,test}/**/*,*}.{{t,j}s{,x},json{,5},md,y{,a}ml}'",
 		"format:fix": "prettier --write '{{src,test}/**/*,*}.{{t,j}s{,x},json{,5},md,y{,a}ml}'",
 		"lint:check": "eslint '{{src,test}/**/*,*}.{t,j}s{,x}'",
 		"lint:fix": "eslint '{{src,test}/**/*,*}.{t,j}s{,x}' --fix",
+		"start:dev": "tsdown --watch",
 		"test-unit": "vitest --passWithNoTests --run --coverage --config vitest.config.ts --project='*#unit'",
 		"test-unit:watch": "vitest --passWithNoTests --config vitest.config.ts --project='*#unit'",
 		"typecheck": "tsc --noEmit"
-	},
-	"lint-staged": {
-		"{{src,test}/**/*,*}.{{t,j}s{,x},json{,5},md,y{,a}ml}": [
-			"prettier --write"
-		],
-		"{{src,test}/**/*,*}.{t,j}s{,x}": [
-			"eslint --fix"
-		]
 	},
 	"prettier": "@abinnovision/prettier-config",
 	"dependencies": {

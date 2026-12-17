@@ -28,18 +28,18 @@ Classification uses three sources, in priority order:
 
 Match dependencies to groups using these rules (first match wins):
 
-| Group Name | Patterns | Matching Strategy |
-|---|---|---|
-| `react-related` | `react`, `react-dom`, `@types/react`, `@types/react-dom` | exact + types |
-| `graphql-related` | `graphql`, `graphql-*`, `@graphql-codegen/*`, `@graphql-yoga/*`, `@apollo/*` | scope + prefix |
-| `vite-related` | `vite`, `vite-*`, `@vitejs/*` | exact + prefix + scope |
-| `vitest-related` | `vitest`, `vitest-*`, `@vitest/*` | exact + prefix + scope |
-| `tailwind-related` | `tailwindcss`, `@tailwindcss/*`, `tailwind-*`, `tw-animate-css` | scope + prefix + exact |
-| `typescript-related` | `typescript`, `@tsconfig/*`, `ts-essentials` | exact + scope |
-| `formatting-linting-related` | `eslint`, `eslint-*`, `prettier`, `@typescript-eslint/*` | exact + prefix + scope |
-| `testing-related` | `@testing-library/*`, `supertest`, `testcontainers`, `happy-dom` | scope + exact |
-| `urql-related` | `urql`, `@urql/*` | exact + scope |
-| `git-hooks-related` | `husky`, `lint-staged`, `@commitlint/*` | exact + scope |
+| Group Name                   | Patterns                                                                     | Matching Strategy      |
+| ---------------------------- | ---------------------------------------------------------------------------- | ---------------------- |
+| `react-related`              | `react`, `react-dom`, `@types/react`, `@types/react-dom`                     | exact + types          |
+| `graphql-related`            | `graphql`, `graphql-*`, `@graphql-codegen/*`, `@graphql-yoga/*`, `@apollo/*` | scope + prefix         |
+| `vite-related`               | `vite`, `vite-*`, `@vitejs/*`                                                | exact + prefix + scope |
+| `vitest-related`             | `vitest`, `vitest-*`, `@vitest/*`                                            | exact + prefix + scope |
+| `tailwind-related`           | `tailwindcss`, `@tailwindcss/*`, `tailwind-*`, `tw-animate-css`              | scope + prefix + exact |
+| `typescript-related`         | `typescript`, `@tsconfig/*`, `ts-essentials`                                 | exact + scope          |
+| `formatting-linting-related` | `eslint`, `eslint-*`, `prettier`, `@typescript-eslint/*`                     | exact + prefix + scope |
+| `testing-related`            | `@testing-library/*`, `supertest`, `testcontainers`, `happy-dom`             | scope + exact          |
+| `urql-related`               | `urql`, `@urql/*`                                                            | exact + scope          |
+| `git-hooks-related`          | `husky`, `lint-staged`, `@commitlint/*`                                      | exact + scope          |
 
 **Organization-scoped packages** (e.g., `@abinnovision/*`) should be grouped by their functional concern, not by org scope. For example, `@abinnovision/eslint-config-*` belongs in `formatting-linting-related`.
 
