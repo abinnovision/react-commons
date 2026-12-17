@@ -8,7 +8,7 @@ local yarn = List("yarn")
 steps {
 	["prettier"] = (Builtins.prettier) {
 		prefix = yarn
-		// release-please writes the changelogs.
+		// tallyrelease writes the changelogs.
 		exclude = List("**/CHANGELOG.md")
 	}
 	// Each workspace has its own eslint config, so eslint runs once per workspace.

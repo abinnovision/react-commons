@@ -74,7 +74,7 @@ commit-msg. When a hook fails, fix the cause.
 
 ## CI/CD
 
-- CI: `app-stack-v1` and `publish-npm-v1` from `abinnovision/actions` (`.github/workflows/build.yaml`)
+- CI: `app-stack-v2` and `publish-npm-v2` from `abinnovision/actions` (`.github/workflows/build.yaml`)
 - Required checks: `CI / Status` and `Lint commits`
-- Prerelease channel: `beta`
+- Releases: tallyrelease (`tallyrelease.yaml`), prerelease channel `beta`
 - Package publishing enabled
