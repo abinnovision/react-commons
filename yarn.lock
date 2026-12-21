@@ -836,7 +836,7 @@ __metadata:
     "@abinnovision/eslint-config-react": "npm:^3.1.0"
     "@abinnovision/prettier-config": "npm:^2.1.5"
     "@radix-ui/react-dialog": "npm:^1.3.4"
-    "@storybook/react": "npm:^11.0.5"
+    "@storybook/react": "npm:^11.0.6"
     "@storybook/react-vite": "npm:^10.3.3"
     "@tailwindcss/vite": "npm:^4.2.2"
     "@types/react": "npm:^19.3.3"
@@ -1976,9 +1976,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/react@npm:^11.0.5":
-  version: 11.0.5
-  resolution: "@storybook/react@npm:11.0.5"
+"@storybook/react@npm:^11.0.6":
+  version: 11.0.6
+  resolution: "@storybook/react@npm:11.0.6"
   peerDependencies:
     "@types/react": ^18.0.0 || ^19.0.0
     "@types/react-dom": ^18.0.0 || ^19.0.0
@@ -1986,7 +1986,7 @@ __metadata:
     react-docgen: ^8.0.2
     react-docgen-typescript: ^2.2.2
     react-dom: ^18.0.0 || ^19.0.0
-    storybook: ^11.0.5
+    storybook: ^11.0.6
     typescript: ^5.9.0 || ^6.0.0 || ^7.0.0
   peerDependenciesMeta:
     "@types/react":
@@ -1997,7 +1997,7 @@ __metadata:
       optional: true
     react-docgen-typescript:
       optional: true
-  checksum: 10/5de1b82df0e4ecf8fb0f82bef0d3412bbc16003fa3bc822b06450f723c967764f42b68bed7e2baab49e5cf123013d8141789b614f8d7fec53fc13e7ccb59622e
+  checksum: 10/0026e4e391548855753576c65304e1674d76de86e9ea2556461560a07b9b65fde040ebd566fd43d653d5087f02fe10ae6b4297c54db3ea65ac6abfbc80abf4c7
   languageName: node
   linkType: hard
 
